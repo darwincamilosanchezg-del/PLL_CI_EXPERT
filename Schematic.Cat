@@ -1,0 +1,5 @@
+TDMCHECKPOINT="1.0"
+PLL_CI_EXPERT/Charge_Pump.Cat type="category"
+PLL_CI_EXPERT/Oscillator.Cat type="category"
+PLL_CI_EXPERT/PLL.Cat type="category"
+PLL_CI_EXPERT/Phaser_Detector.Cat type="category"
